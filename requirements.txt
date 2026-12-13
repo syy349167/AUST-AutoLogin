@@ -1,0 +1,4 @@
+# 本项目刻意不依赖任何第三方库，只用 Python 3.8+ 标准库。
+# 因此这个文件是空的，pip install -r requirements.txt 也不会报错。
+#
+# 如果你以后想加功能（比如 requests、pysocks），把包名写在下面即可。

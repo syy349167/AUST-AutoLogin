@@ -1,0 +1,10 @@
+{
+  "account": "你的学号",
+  "password": "在这里填你的密码",
+  "suffix": "cmcc",
+  "server": "10.255.0.19",
+  "interval": 60,
+  "timeout": 8,
+  "retries": 3,
+  "log_file": "autologin.log"
+}
